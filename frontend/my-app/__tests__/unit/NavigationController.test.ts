@@ -17,6 +17,7 @@ describe("NavigationController", () => {
       { href: "/", label: "Strona główna" },
       { href: "/about", label: "O mnie" },
       { href: "/technologies", label: "Technologie" },
+      { href: "/nasa", label: "NASA" },
     ]);
   });
 
