@@ -2,7 +2,6 @@
 
 :root {
   --md-surface: #f4f6fb;
-  --md-surface-dim: #e8ecf5;
   --md-surface-container: #ffffff;
   --md-surface-container-low: #f8faff;
   --md-surface-container-high: #edf1fa;
@@ -24,7 +23,6 @@
   --color-background: var(--md-surface);
   --color-foreground: var(--md-on-surface);
   --color-surface: var(--md-surface);
-  --color-surface-dim: var(--md-surface-dim);
   --color-surface-container: var(--md-surface-container);
   --color-surface-container-low: var(--md-surface-container-low);
   --color-surface-container-high: var(--md-surface-container-high);
@@ -45,7 +43,6 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --md-surface: #0e1118;
-    --md-surface-dim: #090b10;
     --md-surface-container: #171c26;
     --md-surface-container-low: #131720;
     --md-surface-container-high: #1f2533;

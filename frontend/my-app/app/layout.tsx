@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { TopBar } from "./components/TopBar";
+import { TopBarView } from "@/views/components/TopBarView";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <TopBar />
+        <TopBarView />
         <div className="flex flex-1 flex-col">{children}</div>
         <footer className="border-t border-outline bg-surface-container-low/60 py-6 text-center text-xs text-on-surface-variant">
           Next.js App Router • Motyw Material Design 3

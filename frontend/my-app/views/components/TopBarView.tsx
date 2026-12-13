@@ -2,15 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { NavigationController } from "@/controllers/NavigationController";
 
-const NAV_ITEMS = [
-  { href: "/", label: "Strona główna" },
-  { href: "/o-mnie", label: "O mnie" },
-  { href: "/technologie", label: "Technologie" },
-];
-
-export function TopBar() {
+export function TopBarView() {
   const pathname = usePathname();
+  const navigationController = NavigationController.getInstance();
+  const navItems = navigationController.getNavItems();
 
   return (
     <header className="sticky top-0 z-20 border-b border-outline bg-surface/80 backdrop-blur-md">
@@ -26,8 +23,11 @@ export function TopBar() {
         </Link>
 
         <nav aria-label="Nawigacja główna" className="flex items-center gap-1.5">
-          {NAV_ITEMS.map((item) => {
-            const isActive = pathname === item.href;
+          {navItems.map((item) => {
+            const isActive = navigationController.isActiveRoute(
+              pathname,
+              item.href
+            );
             return (
               <Link
                 key={item.href}
